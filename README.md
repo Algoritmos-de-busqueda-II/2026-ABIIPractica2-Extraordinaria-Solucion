@@ -1,10 +1,10 @@
-# Solución de referencia — Práctica 2 (convocatoria extraordinaria): El Parque de Conservación Humana
+# Solución de referencia - Práctica 2 (convocatoria extraordinaria): El Parque de Conservación Humana
 
 | | |
 |---|---|
 | **Autores** | Sergio Cavero Díaz, José Manuel Colmenar Verdugo, Eduardo García Pardo, Javier Yuste Moure |
 | **Fecha** | 24 de diciembre de 2026 |
-| **Asignatura** | Algoritmos de Búsqueda II — Grado en Inteligencia Artificial |
+| **Asignatura** | Algoritmos de Búsqueda II - Grado en Inteligencia Artificial |
 | **Institución** | Universidad Rey Juan Carlos |
 | **Depósito** | BURJC Digital (https://hdl.handle.net/10115/544177) y Software Heritage |
 | **Licencia** | MIT (ver [LICENSE](LICENSE)) |
@@ -14,7 +14,7 @@
 ## Qué práctica resuelve
 
 Este repositorio contiene la **solución de referencia** de la **Práctica 2 de la convocatoria extraordinaria** de la asignatura
-*Algoritmos de Búsqueda II* (curso 2026-27): **«El Parque de Conservación Humana»**. El enunciado pide metaheurísticas de los **bloques III y IV** (algoritmos de enjambre y algoritmos evolutivos); aquí se resuelve con un **algoritmo memético** (evolutivo, algoritmo 1) y una **colonia de hormigas MAX-MIN** (enjambre, algoritmo 2).
+*Algoritmos de Búsqueda II* (curso 2026-27): **"El Parque de Conservación Humana"**. El enunciado pide metaheurísticas de los **bloques III y IV** (algoritmos de enjambre y algoritmos evolutivos); aquí se resuelve con un **algoritmo memético** (evolutivo, algoritmo 1) y una **colonia de hormigas MAX-MIN** (enjambre, algoritmo 2).
 
 El proyecto parte de la plantilla que se entregó al estudiantado
 (`Algoritmos-de-busqueda-II/2026-ABIIPractica1Template`, Java 21 + Maven) y respeta todas sus reglas: las
@@ -54,7 +54,7 @@ representa con un vector de $M$ enteros: la posición $i$ indica el hábitat del
 
 ## Algoritmos
 
-### Algoritmo 1 — Algoritmo memético (`Algorithms/Algorithm1.java`, `Algorithms/Metaheuristics/MemeticAlgorithm.java`)
+### Algoritmo 1 - Algoritmo memético (`Algorithms/Algorithm1.java`, `Algorithms/Metaheuristics/MemeticAlgorithm.java`)
 
 Algoritmo genético de estado estacionario combinado con búsqueda local:
 
@@ -73,7 +73,7 @@ Algoritmo genético de estado estacionario combinado con búsqueda local:
 - **Reemplazo**: el hijo sustituye al peor individuo si es mejor y su valor no está ya en la
   población (preserva la diversidad).
 
-### Algoritmo 2 — Colonia de hormigas MAX-MIN (`Algorithms/Algorithm2.java`, `Algorithms/Metaheuristics/AntColonyOptimization.java`)
+### Algoritmo 2 - Colonia de hormigas MAX-MIN (`Algorithms/Algorithm2.java`, `Algorithms/Metaheuristics/AntColonyOptimization.java`)
 
 - **Feromona sobre pares**: $\tau_{ij}$ mide lo deseable que es que $i$ y $j$ compartan
   hábitat (independiente de la etiqueta del hábitat). Inicialmente vale 1.
