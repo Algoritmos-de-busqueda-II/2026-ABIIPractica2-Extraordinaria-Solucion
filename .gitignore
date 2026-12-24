@@ -1,0 +1,28 @@
+# Ignore files for Visual Studio Code
+.vscode/
+
+# Ignore files for IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+out/
+
+# Ignore Java build files
+*.class
+*.jar
+*.war
+*.ear
+
+# Ignore Maven target directory
+target/
+
+# Ignore Gradle build files
+.gradle/
+build/
+
+# Ignore logs
+*.log
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
