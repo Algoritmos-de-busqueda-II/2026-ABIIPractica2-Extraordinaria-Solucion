@@ -156,12 +156,10 @@ Los ficheros `results/*.csv` siguen el formato de entrega del enunciado (cabecer
 `Nombre;Apellidos;DNI;Metaheurística` y una línea `instancia;valor;tiempo (s);solución` por
 instancia). El fichero `Comparacion.xlsx` de la plantilla se conserva sin rellenar. (`GreedyRandomizedConstructive` se incluye por ser común con la solución de la práctica 1, aunque estos algoritmos no lo usan.)
 
-## Uso de inteligencia artificial
-
-El código, las pruebas añadidas y este README se han desarrollado con ayuda de un asistente de
-inteligencia artificial generativa (Claude, de Anthropic), a partir de los enunciados oficiales y
-de la plantilla de la práctica. Los autores han revisado el código y los resultados.
-
 ## Licencia
 
 Distribuido bajo la licencia MIT. Consulte el fichero [LICENSE](LICENSE).
+
+---
+
+Para la elaboración del código se han usado asistentes de programación que utilizan inteligencia artificial.
