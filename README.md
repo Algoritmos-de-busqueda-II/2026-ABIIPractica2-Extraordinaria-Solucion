@@ -2,11 +2,11 @@
 
 | | |
 |---|---|
-| **Autores** | Sergio Cavero Díaz, José Manuel Colmenar Verdugo, Eduardo García Pardo, Javier Yuste Moure [REVISAR] |
+| **Autores** | Sergio Cavero Díaz, José Manuel Colmenar Verdugo, Eduardo García Pardo, Javier Yuste Moure |
 | **Fecha** | 24 de diciembre de 2026 |
 | **Asignatura** | Algoritmos de Búsqueda II — Grado en Inteligencia Artificial |
 | **Institución** | Universidad Rey Juan Carlos |
-| **Depósito** | BURJC Digital (https://burjcdigital.urjc.es) y Software Heritage (SWHID pendiente) — Handle: https://hdl.handle.net/10115/544177 |
+| **Depósito** | BURJC Digital (https://hdl.handle.net/10115/544177) y Software Heritage |
 | **Licencia** | MIT (ver [LICENSE](LICENSE)) |
 
 > Material docente en abierto de la Universidad Rey Juan Carlos.
@@ -160,7 +160,7 @@ instancia). El fichero `Comparacion.xlsx` de la plantilla se conserva sin rellen
 
 El código, las pruebas añadidas y este README se han desarrollado con ayuda de un asistente de
 inteligencia artificial generativa (Claude, de Anthropic), a partir de los enunciados oficiales y
-de la plantilla de la práctica. Los autores han revisado el código y los resultados [REVISAR].
+de la plantilla de la práctica. Los autores han revisado el código y los resultados.
 
 ## Licencia
 
