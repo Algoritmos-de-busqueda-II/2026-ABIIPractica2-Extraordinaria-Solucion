@@ -151,7 +151,7 @@ el fichero `Comparacion.xlsx`). La desviación se calcula como (valor − refere
 | Humanos9.txt | 480 | 20 | 287381 | 375221.93 | +30.57 | 4.80 | 368815.80 | +28.34 | 4.80 |
 | Humanos10.txt | 480 | 20 | 284624 | 373874.45 | +31.36 | 4.80 | 367143.10 | +28.99 | 4.80 |
 
-Los dos algoritmos superan la referencia en todas las instancias (en `Humanos5.txt`, con solo 12 humanos, la igualan) y emplean, en total, unos 42 s para las 10 instancias, frente a los 600 s permitidos.
+Los dos algoritmos superan la referencia en todas las instancias (en `Humanos5.txt`, con solo 12 humanos, la igualan) y emplean unos 33 s cada uno para las 10 instancias, frente a los 600 s permitidos.
 Los ficheros `results/*.csv` siguen el formato de entrega del enunciado (cabecera
 `Nombre;Apellidos;DNI;Metaheurística` y una línea `instancia;valor;tiempo (s);solución` por
 instancia). El fichero `Comparacion.xlsx` de la plantilla se conserva sin rellenar. (`GreedyRandomizedConstructive` se incluye por ser común con la solución de la práctica 1, aunque estos algoritmos no lo usan.)
